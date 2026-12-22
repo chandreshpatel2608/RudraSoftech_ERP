@@ -1,0 +1,2808 @@
+﻿<Project DefaultTargets="Build" ToolsVersion="3.5" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectType>Local</ProjectType>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{298E74DF-43E8-4967-BE9D-2EC8624589A8}</ProjectGuid>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ApplicationIcon>MyIcon.ico</ApplicationIcon>
+    <AssemblyKeyContainerName>
+    </AssemblyKeyContainerName>
+    <AssemblyName>ERP</AssemblyName>
+    <AssemblyOriginatorKeyFile>
+    </AssemblyOriginatorKeyFile>
+    <AssemblyOriginatorKeyMode>None</AssemblyOriginatorKeyMode>
+    <DefaultClientScript>JScript</DefaultClientScript>
+    <DefaultHTMLPageLayout>Grid</DefaultHTMLPageLayout>
+    <DefaultTargetSchema>IE50</DefaultTargetSchema>
+    <DelaySign>false</DelaySign>
+    <OutputType>WinExe</OutputType>
+    <OptionCompare>Binary</OptionCompare>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>Off</OptionStrict>
+    <RootNamespace>GUI</RootNamespace>
+    <StartupObject>GUI.StartUp</StartupObject>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <MyType>WindowsFormsWithCustomSubMain</MyType>
+    <OldToolsVersion>0.0</OldToolsVersion>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <IsWebBootstrapper>true</IsWebBootstrapper>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <TargetFrameworkSubset>
+    </TargetFrameworkSubset>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+    <TargetZone>LocalIntranet</TargetZone>
+    <GenerateManifests>false</GenerateManifests>
+    <PublishUrl>http://localhost/Demo/</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Web</InstallFrom>
+    <UpdateEnabled>true</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>
+    </DocumentationFile>
+    <BaseAddress>285212672</BaseAddress>
+    <ConfigurationOverrideFile>
+    </ConfigurationOverrideFile>
+    <DefineConstants>
+    </DefineConstants>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DebugSymbols>true</DebugSymbols>
+    <Optimize>false</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>41999,42016,42017,42018,42019,42032</NoWarn>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>
+    </DocumentationFile>
+    <BaseAddress>285212672</BaseAddress>
+    <ConfigurationOverrideFile>
+    </ConfigurationOverrideFile>
+    <DefineConstants>
+    </DefineConstants>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DebugSymbols>false</DebugSymbols>
+    <Optimize>true</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>41999,42016,42017,42018,42019,42032</NoWarn>
+    <DebugType>none</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x64' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <BaseAddress>285212672</BaseAddress>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>41999,42016,42017,42018,42019,42032</NoWarn>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x64' ">
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <BaseAddress>285212672</BaseAddress>
+    <Optimize>true</Optimize>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>41999,42016,42017,42018,42019,42032</NoWarn>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DividerPanel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=09c394fd536ab886, processorArchitecture=MSIL" />
+    <Reference Include="Interop.LabelGalleryPlus3WR, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=12.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c" />
+    <Reference Include="Microsoft.Office.Interop.Outlook, Version=12.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c" />
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=9.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="Newtonsoft.Json, Version=11.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>bin\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Platinum, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL" />
+    <Reference Include="platinumTextbox, Version=1.0.5705.24892, Culture=neutral, processorArchitecture=MSIL" />
+    <Reference Include="Skin, Version=1.0.5701.17102, Culture=neutral, processorArchitecture=MSIL" />
+    <Reference Include="System">
+      <Name>System</Name>
+    </Reference>
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data">
+      <Name>System.Data</Name>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Drawing">
+      <Name>System.Drawing</Name>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="System.Web.Extensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Windows.Forms">
+      <Name>System.Windows.Forms</Name>
+    </Reference>
+    <Reference Include="System.Xml">
+      <Name>System.XML</Name>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Data" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admin\frmDistrict.Designer.vb">
+      <DependentUpon>frmDistrict.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\frmDistrict.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\frmAccountSetup.Designer.vb">
+      <DependentUpon>frmAccountSetup.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\frmAccountSetup.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Agent\frmAgentOutStanding.Designer.vb">
+      <DependentUpon>frmAgentOutStanding.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Agent\frmAgentOutStanding.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Agent\frmAgentReceipt.Designer.vb">
+      <DependentUpon>frmAgentReceipt.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Agent\frmAgentReceipt.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="app_code\MyDataClass.vb" />
+    <Compile Include="Business Management\03 Inquiry\frmEndOfDay.Designer.vb">
+      <DependentUpon>frmEndOfDay.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\03 Inquiry\frmEndOfDay.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\03 Inquiry\frmPurchaseInquiry.Designer.vb">
+      <DependentUpon>frmPurchaseInquiry.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\03 Inquiry\frmPurchaseInquiry.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\03 Inquiry\frmSalesInquiry.Designer.vb">
+      <DependentUpon>frmSalesInquiry.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\03 Inquiry\frmSalesInquiry.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\03 Inquiry\frmSalesUtility.Designer.vb">
+      <DependentUpon>frmSalesUtility.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\03 Inquiry\frmSalesUtility.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\03 Inquiry\frmStockInquiry.Designer.vb">
+      <DependentUpon>frmStockInquiry.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\03 Inquiry\frmStockInquiry.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\04 Register\frmPurchaseRegister.Designer.vb">
+      <DependentUpon>frmPurchaseRegister.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\04 Register\frmPurchaseRegister.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\04 Register\frmPurchaseReturnRegister.Designer.vb">
+      <DependentUpon>frmPurchaseReturnRegister.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\04 Register\frmPurchaseReturnRegister.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\04 Register\frmRegDeliveryDate.Designer.vb">
+      <DependentUpon>frmRegDeliveryDate.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\04 Register\frmRegDeliveryDate.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\04 Register\frmRegOpeningStock.Designer.vb">
+      <DependentUpon>frmRegOpeningStock.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\04 Register\frmRegOpeningStock.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\04 Register\frmSalesRegister.Designer.vb">
+      <DependentUpon>frmSalesRegister.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\04 Register\frmSalesRegister.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\04 Register\frmSalesReturnRegister.Designer.vb">
+      <DependentUpon>frmSalesReturnRegister.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\04 Register\frmSalesReturnRegister.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepStatement.Designer.vb">
+      <DependentUpon>frmRepStatement.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepStatement.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepSummary.Designer.vb">
+      <DependentUpon>frmRepSummary.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepSummary.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmAgentLedger.Designer.vb">
+      <DependentUpon>frmAgentLedger.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmAgentLedger.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmAgentWisePurchase.Designer.vb">
+      <DependentUpon>frmAgentWisePurchase.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmAgentWisePurchase.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmAsOnDateStockLedger.Designer.vb">
+      <DependentUpon>frmAsOnDateStockLedger.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmAsOnDateStockLedger.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmItemCategoryWisePurchase.Designer.vb">
+      <DependentUpon>frmItemCategoryWisePurchase.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmItemCategoryWisePurchase.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmItemWisePurchase.Designer.vb">
+      <DependentUpon>frmItemWisePurchase.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmItemWisePurchase.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmnewSalesAnalysis.Designer.vb">
+      <DependentUpon>frmnewSalesAnalysis.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmnewSalesAnalysis.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmPriceReport.Designer.vb">
+      <DependentUpon>frmPriceReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmPriceReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepBillWiseProfit.Designer.vb">
+      <DependentUpon>frmRepBillWiseProfit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepBillWiseProfit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepCustomerWiseItemMovement.Designer.vb">
+      <DependentUpon>frmRepCustomerWiseItemMovement.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepCustomerWiseItemMovement.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepCustomerWiseOutStanding.Designer.vb">
+      <DependentUpon>frmRepCustomerWiseOutStanding.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepCustomerWiseOutStanding.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepCustomerWiseSales.Designer.vb">
+      <DependentUpon>frmRepCustomerWiseSales.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepCustomerWiseSales.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepDepartmentWiseStock.Designer.vb">
+      <DependentUpon>frmRepDepartmentWiseStock.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepDepartmentWiseStock.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepFastMovingItems.Designer.vb">
+      <DependentUpon>frmRepFastMovingItems.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepFastMovingItems.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepFORM201B.Designer.vb">
+      <DependentUpon>frmRepFORM201B.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepFORM201B.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepItemCategoryWiseSales.Designer.vb">
+      <DependentUpon>frmRepItemCategoryWiseSales.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepItemCategoryWiseSales.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepItemCategoryWiseStock.Designer.vb">
+      <DependentUpon>frmRepItemCategoryWiseStock.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepItemCategoryWiseStock.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepItemWiseSales.designer.vb">
+      <DependentUpon>frmRepItemWiseSales.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepItemWiseSales.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepLowStockAnalysis.Designer.vb">
+      <DependentUpon>frmRepLowStockAnalysis.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepLowStockAnalysis.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepMISWithoutTaxPurchase.Designer.vb">
+      <DependentUpon>frmRepMISWithoutTaxPurchase.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepMISWithoutTaxPurchase.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepMonthWisePurchase.Designer.vb">
+      <DependentUpon>frmRepMonthWisePurchase.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepMonthWisePurchase.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepMonthWiseSales.Designer.vb">
+      <DependentUpon>frmRepMonthWiseSales.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepMonthWiseSales.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepPurchaseWiseCST.Designer.vb">
+      <DependentUpon>frmRepPurchaseWiseCST.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepPurchaseWiseCST.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepSalesAnalysis.Designer.vb">
+      <DependentUpon>frmRepSalesAnalysis.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepSalesAnalysis.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepSalesmanTarget.Designer.vb">
+      <DependentUpon>frmRepSalesmanTarget.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepSalesmanTarget.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepSalesmanWiseSales.Designer.vb">
+      <DependentUpon>frmRepSalesmanWiseSales.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepSalesmanWiseSales.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepSlowMovingItem.Designer.vb">
+      <DependentUpon>frmRepSlowMovingItem.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepSlowMovingItem.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepSupOutStanding.designer.vb">
+      <DependentUpon>frmRepSupOutStanding.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepSupOutStanding.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepSupplierWiseItemCategoryWiseStock.Designer.vb">
+      <DependentUpon>frmRepSupplierWiseItemCategoryWiseStock.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepSupplierWiseItemCategoryWiseStock.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepSupplierWiseProfit.Designer.vb">
+      <DependentUpon>frmRepSupplierWiseProfit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepSupplierWiseProfit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepSupplierWiseSales.Designer.vb">
+      <DependentUpon>frmRepSupplierWiseSales.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmRepSupplierWiseSales.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmrptTransport.designer.vb">
+      <DependentUpon>frmrptTransport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmrptTransport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmStockAnalysis.designer.vb">
+      <DependentUpon>frmStockAnalysis.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmStockAnalysis.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmSupplierGroupWisePurchase.Designer.vb">
+      <DependentUpon>frmSupplierGroupWisePurchase.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Business Management\05 Reports\frmSupplierGroupWisePurchase.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CRM\frmfollowup.Designer.vb">
+      <DependentUpon>frmfollowup.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CRM\frmfollowup.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CRM\frmInquiry.designer.vb">
+      <DependentUpon>frmInquiry.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CRM\frmInquiry.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmRepLR.Designer.vb">
+      <DependentUpon>frmRepLR.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmRepLR.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GST\frmUnregGST.Designer.vb">
+      <DependentUpon>frmUnregGST.vb</DependentUpon>
+    </Compile>
+    <Compile Include="GST\frmUnregGST.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GST\frmGSTCredit.Designer.vb">
+      <DependentUpon>frmGSTCredit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="GST\frmGSTCredit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GST\frmHSN.Designer.vb">
+      <DependentUpon>frmHSN.vb</DependentUpon>
+    </Compile>
+    <Compile Include="GST\frmHSN.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GST\frmCrNote.Designer.vb">
+      <DependentUpon>frmCrNote.vb</DependentUpon>
+    </Compile>
+    <Compile Include="GST\frmCrNote.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GST\frmDbNote.Designer.vb">
+      <DependentUpon>frmDbNote.vb</DependentUpon>
+    </Compile>
+    <Compile Include="GST\frmDbNote.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GST\frmGSTEntry.Designer.vb">
+      <DependentUpon>frmGSTEntry.vb</DependentUpon>
+    </Compile>
+    <Compile Include="GST\frmGSTEntry.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GST\frmGSTR3B.Designer.vb">
+      <DependentUpon>frmGSTR3B.vb</DependentUpon>
+    </Compile>
+    <Compile Include="GST\frmGSTR3B.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GST\frmGSTSales.Designer.vb">
+      <DependentUpon>frmGSTSales.vb</DependentUpon>
+    </Compile>
+    <Compile Include="GST\frmGSTSales.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GST\frmRepComputation.Designer.vb">
+      <DependentUpon>frmRepComputation.vb</DependentUpon>
+    </Compile>
+    <Compile Include="GST\frmRepComputation.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GST\frmClearBill.Designer.vb">
+      <DependentUpon>frmClearBill.vb</DependentUpon>
+    </Compile>
+    <Compile Include="GST\frmClearBill.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmAgent.Designer.vb">
+      <DependentUpon>frmAgent.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmAgent.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AssemblyInfo.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Master\frmMesurementType.Designer.vb">
+      <DependentUpon>frmMesurementType.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmMesurementType.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmOpeningItemStock.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmPriceItem.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmDesignNo.Designer.vb">
+      <DependentUpon>frmDesignNo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmDesignNo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmItemCreateUtility.Designer.vb">
+      <DependentUpon>frmItemCreateUtility.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmItemCreateUtility.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmStockPoint.Designer.vb">
+      <DependentUpon>frmStockPoint.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmStockPoint.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MDI\About.Designer.vb">
+      <DependentUpon>About.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MDI\About.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmlotSales.Designer.vb">
+      <DependentUpon>frmlotSales.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmlotSales.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmDailyChalan.Designer.vb">
+      <DependentUpon>frmDailyChalan.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmDailyChalan.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmFeraSales.Designer.vb">
+      <DependentUpon>frmFeraSales.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmFeraSales.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmShop.Designer.vb">
+      <DependentUpon>frmShop.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmShop.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmtaxPurchaseReturn.designer.vb">
+      <DependentUpon>frmtaxPurchaseReturn.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmtaxPurchaseReturn.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmNewPurchaseG.designer.vb">
+      <DependentUpon>frmNewPurchaseG.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmNewPurchaseG.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmRedimaid.designer.vb">
+      <DependentUpon>frmRedimaid.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmRedimaid.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmSalesExport.Designer.vb">
+      <DependentUpon>frmSalesExport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmSalesExport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmsalesLocal.designer.vb">
+      <DependentUpon>frmsalesLocal.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmsalesLocal.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmIceCream.designer.vb">
+      <DependentUpon>frmIceCream.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmIceCream.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmAgentbill.Designer.vb">
+      <DependentUpon>frmAgentbill.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmAgentbill.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmPurchaseBarcode.Designer.vb">
+      <DependentUpon>frmPurchaseBarcode.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmPurchaseBarcode.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmReco.Designer.vb">
+      <DependentUpon>frmReco.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmReco.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmReturnSales.Designer.vb">
+      <DependentUpon>frmReturnSales.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmReturnSales.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmSalesBarcode.designer.vb">
+      <DependentUpon>frmSalesBarcode.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmSalesBarcode.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmSmallbill.Designer.vb">
+      <DependentUpon>frmSmallbill.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmSmallbill.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frm2Embrodary.Designer.vb">
+      <DependentUpon>frm2Embrodary.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frm2Embrodary.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmchalan.Designer.vb">
+      <DependentUpon>frmchalan.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmchalan.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmGatepassentry.designer.vb">
+      <DependentUpon>frmGatepassentry.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmGatepassentry.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmItemMerge.Designer.vb">
+      <DependentUpon>frmItemMerge.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmItemMerge.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmNewPurchase.Designer.vb">
+      <DependentUpon>frmNewPurchase.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmNewPurchase.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmOpeningStock.Designer.vb">
+      <DependentUpon>frmOpeningStock.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmOpeningStock.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmbatch.designer.vb">
+      <DependentUpon>frmbatch.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmbatch.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frm1Tax.designer.vb">
+      <DependentUpon>frm1Tax.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frm1Tax.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmPurchase1.designer.vb">
+      <DependentUpon>frmPurchase1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmPurchase1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmTax.designer.vb">
+      <DependentUpon>frmTax.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmTax.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\preview.Designer.vb">
+      <DependentUpon>preview.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\preview.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dashboard\frmItemDeliveryInquiry.Designer.vb">
+      <DependentUpon>frmItemDeliveryInquiry.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Dashboard\frmItemDeliveryInquiry.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dashboard\frmRepCustomerBillPrint.Designer.vb">
+      <DependentUpon>frmRepCustomerBillPrint.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Dashboard\frmRepCustomerBillPrint.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dashboard\frmStockItemwise.Designer.vb">
+      <DependentUpon>frmStockItemwise.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Dashboard\frmStockItemwise.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CRM\frmCoupons.Designer.vb">
+      <DependentUpon>frmCoupons.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CRM\frmCoupons.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CRM\frmFields.Designer.vb">
+      <DependentUpon>frmFields.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CRM\frmFields.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CRM\frmUDFTemplate.Designer.vb">
+      <DependentUpon>frmUDFTemplate.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CRM\frmUDFTemplate.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CRM\frmCouponIssue.Designer.vb">
+      <DependentUpon>frmCouponIssue.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CRM\frmCouponIssue.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CRM\frmPopup.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CRM\frmReplacements.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmAccountGroup.Designer.vb">
+      <DependentUpon>frmAccountGroup.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmAccountGroup.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmCashReceiptPaymentEntry.Designer.vb">
+      <DependentUpon>frmCashReceiptPaymentEntry.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmCashReceiptPaymentEntry.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmCreditNote.Designer.vb">
+      <DependentUpon>frmCreditNote.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmCreditNote.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmDebitNote.Designer.vb">
+      <DependentUpon>frmDebitNote.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmDebitNote.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmDocumentAllocation.Designer.vb">
+      <DependentUpon>frmDocumentAllocation.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmDocumentAllocation.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmIncomeEntry.Designer.vb">
+      <DependentUpon>frmIncomeEntry.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmIncomeEntry.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmJournalVoucher.Designer.vb">
+      <DependentUpon>frmJournalVoucher.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmJournalVoucher.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dashboard\frmGroupWiseOutStanding.Designer.vb">
+      <DependentUpon>frmGroupWiseOutStanding.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Dashboard\frmGroupWiseOutStanding.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmMonthlyView.Designer.vb">
+      <DependentUpon>frmMonthlyView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmMonthlyView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmRegBankReceipt.Designer.vb">
+      <DependentUpon>frmRegBankReceipt.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmRegBankReceipt.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmCashAndBankBook.Designer.vb">
+      <DependentUpon>frmCashAndBankBook.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmCashAndBankBook.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmFinalReportBalanceSheet.Designer.vb">
+      <DependentUpon>frmFinalReportBalanceSheet.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmFinalReportBalanceSheet.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmFinalReportProfitAndLoss.Designer.vb">
+      <DependentUpon>frmFinalReportProfitAndLoss.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmFinalReportProfitAndLoss.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmFinalReportTrialBalance.Designer.vb">
+      <DependentUpon>frmFinalReportTrialBalance.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmFinalReportTrialBalance.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmRepBankBook.Designer.vb">
+      <DependentUpon>frmRepBankBook.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmRepBankBook.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmRepCashBook.Designer.vb">
+      <DependentUpon>frmRepCashBook.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmRepCashBook.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmRepCustomerBillSummary.Designer.vb">
+      <DependentUpon>frmRepCustomerBillSummary.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmRepCustomerBillSummary.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmRepDateWiseCashFlow.Designer.vb">
+      <DependentUpon>frmRepDateWiseCashFlow.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmRepDateWiseCashFlow.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Maintenance\frmLedgerRebuild.Designer.vb">
+      <DependentUpon>frmLedgerRebuild.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Maintenance\frmLedgerRebuild.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MDI\frmBrowser.Designer.vb">
+      <DependentUpon>frmBrowser.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MDI\frmBrowser.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MDI\SplashScreen1.Designer.vb">
+      <DependentUpon>SplashScreen1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MDI\SplashScreen1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payroll\frmHoliday.Designer.vb">
+      <DependentUpon>frmHoliday.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Payroll\frmHoliday.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payroll\frmShift.Designer.vb">
+      <DependentUpon>frmShift.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Payroll\frmShift.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payroll\frmEmployee.Designer.vb">
+      <DependentUpon>frmEmployee.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Payroll\frmEmployee.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payroll\frmPayrollDepartment.Designer.vb">
+      <DependentUpon>frmPayrollDepartment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Payroll\frmPayrollDepartment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payroll\frmPayrollDesignation.Designer.vb">
+      <DependentUpon>frmPayrollDesignation.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Payroll\frmPayrollDesignation.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payroll\frmAttendance1.Designer.vb">
+      <DependentUpon>frmAttendance1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Payroll\frmAttendance1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payroll\frmUpadEntry.Designer.vb">
+      <DependentUpon>frmUpadEntry.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Payroll\frmUpadEntry.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payroll\frmHourlySalaryPosting.Designer.vb">
+      <DependentUpon>frmHourlySalaryPosting.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Payroll\frmHourlySalaryPosting.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payroll\frmLeave.Designer.vb">
+      <DependentUpon>frmLeave.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Payroll\frmLeave.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payroll\frmLoan.designer.vb">
+      <DependentUpon>frmLoan.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Payroll\frmLoan.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payroll\frmRepDateWiseAttendance.Designer.vb">
+      <DependentUpon>frmRepDateWiseAttendance.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Payroll\frmRepDateWiseAttendance.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payroll\frmEmployeeSummary.designer.vb">
+      <DependentUpon>frmEmployeeSummary.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Payroll\frmEmployeeSummary.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Production\frmLotNo.Designer.vb">
+      <DependentUpon>frmLotNo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Production\frmLotNo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Production\frmJobIssue.Designer.vb">
+      <DependentUpon>frmJobIssue.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Production\frmJobIssue.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Production\frmJobOrder.Designer.vb">
+      <DependentUpon>frmJobOrder.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Production\frmJobOrder.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Production\frmJobReceived.Designer.vb">
+      <DependentUpon>frmJobReceived.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Production\frmJobReceived.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Production\frmProcessWisePendingInquiry.Designer.vb">
+      <DependentUpon>frmProcessWisePendingInquiry.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Production\frmProcessWisePendingInquiry.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Production\frmWorkerWisePendingInquiry.Designer.vb">
+      <DependentUpon>frmWorkerWisePendingInquiry.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Production\frmWorkerWisePendingInquiry.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Production\frmRegJobIssue.Designer.vb">
+      <DependentUpon>frmRegJobIssue.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Production\frmRegJobIssue.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Production\frmRegJobReceived.Designer.vb">
+      <DependentUpon>frmRegJobReceived.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Production\frmRegJobReceived.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportDataSet.vb">
+      <DependentUpon>ReportDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="SMS\frmBirthdaySMS.Designer.vb">
+      <DependentUpon>frmBirthdaySMS.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SMS\frmBirthdaySMS.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SMS\frmUpdateDNDList.Designer.vb">
+      <DependentUpon>frmUpdateDNDList.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SMS\frmUpdateDNDList.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Utility\frmAddressBook.Designer.vb">
+      <DependentUpon>frmAddressBook.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Utility\frmAddressBook.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Utility\frmBackupRestore.Designer.vb">
+      <DependentUpon>frmBackupRestore.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Utility\frmBackupRestore.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmBalanceSheetGroups.Designer.vb">
+      <DependentUpon>frmBalanceSheetGroups.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmBalanceSheetGroups.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmBank.Designer.vb">
+      <DependentUpon>frmBank.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmBank.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmBankPayment.Designer.vb">
+      <DependentUpon>frmBankPayment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmBankPayment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmBankReceipt.Designer.vb">
+      <DependentUpon>frmBankReceipt.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmBankReceipt.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MDI\BlackBox.vb" />
+    <Compile Include="Master\frmNarration.Designer.vb">
+      <DependentUpon>frmNarration.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmNarration.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmCashReceipt.Designer.vb">
+      <DependentUpon>frmCashReceipt.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmCashReceipt.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmCash.Designer.vb">
+      <DependentUpon>frmCash.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmCash.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmCashPayment.Designer.vb">
+      <DependentUpon>frmCashPayment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmCashPayment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\frmCity.Designer.vb">
+      <DependentUpon>frmCity.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\frmCity.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmColor.Designer.vb">
+      <DependentUpon>frmColor.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmColor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\frmCompany.Designer.vb">
+      <DependentUpon>frmCompany.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\frmCompany.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MDI\Constants.vb" />
+    <Compile Include="Controls\SearchControl.Designer.vb">
+      <DependentUpon>SearchControl.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\SearchControl.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Admin\frmCostEncryptMethod.Designer.vb">
+      <DependentUpon>frmCostEncryptMethod.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\frmCostEncryptMethod.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\frmCountry.Designer.vb">
+      <DependentUpon>frmCountry.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\frmCountry.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmCustomerGroup.Designer.vb">
+      <DependentUpon>frmCustomerGroup.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmCustomerGroup.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmCustomer.Designer.vb">
+      <DependentUpon>frmCustomer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmCustomer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dashboard\frmDashboard.Designer.vb">
+      <DependentUpon>frmDashboard.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Dashboard\frmDashboard.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmDepartment.Designer.vb">
+      <DependentUpon>frmDepartment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmDepartment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmEstimate.Designer.vb">
+      <DependentUpon>frmEstimate.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmEstimate.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\FrmChangePassword.Designer.vb">
+      <DependentUpon>FrmChangePassword.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FrmChangePassword.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MDI\frmLogin.Designer.vb">
+      <DependentUpon>frmLogin.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MDI\frmLogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MDI\frmParent.Designer.vb">
+      <DependentUpon>frmParent.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MDI\frmParent.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmGeneralExpence.Designer.vb">
+      <DependentUpon>frmGeneralExpence.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmGeneralExpence.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmGeneralAccount.Designer.vb">
+      <DependentUpon>frmGeneralAccount.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmGeneralAccount.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dashboard\frmAccountInquiry.Designer.vb">
+      <DependentUpon>frmAccountInquiry.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Dashboard\frmAccountInquiry.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmItemCategory.Designer.vb">
+      <DependentUpon>frmItemCategory.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmItemCategory.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmItemNotes.Designer.vb">
+      <DependentUpon>frmItemNotes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmItemNotes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmItem.Designer.vb">
+      <DependentUpon>frmItem.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmItem.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmOpeningBalance.Designer.vb">
+      <DependentUpon>frmOpeningBalance.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmOpeningBalance.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Production\frmProcess.Designer.vb">
+      <DependentUpon>frmProcess.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Production\frmProcess.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Production\frmProcessTemplate.Designer.vb">
+      <DependentUpon>frmProcessTemplate.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Production\frmProcessTemplate.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Production\frmWorker.Designer.vb">
+      <DependentUpon>frmWorker.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Production\frmWorker.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmWholeSales.Designer.vb">
+      <DependentUpon>frmWholeSales.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmWholeSales.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SMS\frmCustomizedSMS.Designer.vb">
+      <DependentUpon>frmCustomizedSMS.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SMS\frmCustomizedSMS.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SMS\frmOutStandingSMS.Designer.vb">
+      <DependentUpon>frmOutStandingSMS.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SMS\frmOutStandingSMS.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SMS\frmSMSSettings.Designer.vb">
+      <DependentUpon>frmSMSSettings.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SMS\frmSMSSettings.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmStock.Designer.vb">
+      <DependentUpon>frmStock.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmStock.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\frmParameterSetup.Designer.vb">
+      <DependentUpon>frmParameterSetup.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\frmParameterSetup.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmPattern.Designer.vb">
+      <DependentUpon>frmPattern.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmPattern.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Utility\frmBarCodePrint.Designer.vb">
+      <DependentUpon>frmBarCodePrint.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Utility\frmBarCodePrint.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Utility\frmBarcodeStockInquiry.designer.vb">
+      <DependentUpon>frmBarcodeStockInquiry.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Utility\frmBarcodeStockInquiry.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Utility\frmChequePrint.Designer.vb">
+      <DependentUpon>frmChequePrint.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Utility\frmChequePrint.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Utility\frmImportMasters.Designer.vb">
+      <DependentUpon>frmImportMasters.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Utility\frmImportMasters.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Utility\frmManualLabelPrint.Designer.vb">
+      <DependentUpon>frmManualLabelPrint.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Utility\frmManualLabelPrint.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Utility\frmPrintAddressLabel.Designer.vb">
+      <DependentUpon>frmPrintAddressLabel.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Utility\frmPrintAddressLabel.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Utility\frmPrintEnvelope.Designer.vb">
+      <DependentUpon>frmPrintEnvelope.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Utility\frmPrintEnvelope.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmPurchaseReturn.Designer.vb">
+      <DependentUpon>frmPurchaseReturn.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmPurchaseReturn.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmReceiptBookIssue.Designer.vb">
+      <DependentUpon>frmReceiptBookIssue.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmReceiptBookIssue.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportDataSet.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ReportDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmCashReceiptRegister.Designer.vb">
+      <DependentUpon>frmCashReceiptRegister.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmCashReceiptRegister.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmRepBankPaymentRegister.Designer.vb">
+      <DependentUpon>frmRepBankPaymentRegister.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmRepBankPaymentRegister.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmRepCashPaymentRegister.Designer.vb">
+      <DependentUpon>frmRepCashPaymentRegister.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmRepCashPaymentRegister.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GST\frmRepPurchaseWiseVAT.Designer.vb">
+      <DependentUpon>frmRepPurchaseWiseVAT.vb</DependentUpon>
+    </Compile>
+    <Compile Include="GST\frmRepPurchaseWiseVAT.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GST\frmRepSalesWiseVAT.Designer.vb">
+      <DependentUpon>frmRepSalesWiseVAT.vb</DependentUpon>
+    </Compile>
+    <Compile Include="GST\frmRepSalesWiseVAT.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmPartyLedgerSummary.designer.vb">
+      <DependentUpon>frmPartyLedgerSummary.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmPartyLedgerSummary.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dashboard\frmRepDailyActivityStatement.designer.vb">
+      <DependentUpon>frmRepDailyActivityStatement.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Dashboard\frmRepDailyActivityStatement.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmRepOpeningBalanceRegister.Designer.vb">
+      <DependentUpon>frmRepOpeningBalanceRegister.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmRepOpeningBalanceRegister.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="General Ledger\frmReportAccountStatement.Designer.vb">
+      <DependentUpon>frmReportAccountStatement.vb</DependentUpon>
+    </Compile>
+    <Compile Include="General Ledger\frmReportAccountStatement.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmSalesMan.Designer.vb">
+      <DependentUpon>frmSalesMan.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmSalesMan.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transactions\frmSalesReturn.Designer.vb">
+      <DependentUpon>frmSalesReturn.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transactions\frmSalesReturn.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmSize.Designer.vb">
+      <DependentUpon>frmSize.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmSize.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\frmState.Designer.vb">
+      <DependentUpon>frmState.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\frmState.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Utility\frmRemider.Designer.vb">
+      <DependentUpon>frmRemider.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Utility\frmRemider.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Utility\frmShowReminder.Designer.vb">
+      <DependentUpon>frmShowReminder.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Utility\frmShowReminder.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Utility\frmVoucherReOrdering.Designer.vb">
+      <DependentUpon>frmVoucherReOrdering.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Utility\frmVoucherReOrdering.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Utility\Import.Designer.vb">
+      <DependentUpon>Import.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Utility\Import.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Utility\frmMultiImageSlideShow.Designer.vb">
+      <DependentUpon>frmMultiImageSlideShow.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Utility\frmMultiImageSlideShow.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Utility\frmStockImageUpdates.Designer.vb">
+      <DependentUpon>frmStockImageUpdates.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Utility\frmStockImageUpdates.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Utility\frmStockUpdate.Designer.vb">
+      <DependentUpon>frmStockUpdate.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Utility\frmStockUpdate.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmStyle.Designer.vb">
+      <DependentUpon>frmStyle.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmStyle.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmSupplier.Designer.vb">
+      <DependentUpon>frmSupplier.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmSupplier.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\frmTaxSetup.Designer.vb">
+      <DependentUpon>frmTaxSetup.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\frmTaxSetup.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmTransport.Designer.vb">
+      <DependentUpon>frmTransport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmTransport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\frmUOM.Designer.vb">
+      <DependentUpon>frmUOM.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Master\frmUOM.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\frmResetLogin.Designer.vb">
+      <DependentUpon>frmResetLogin.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\frmResetLogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\frmUser.Designer.vb">
+      <DependentUpon>frmUser.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\frmUser.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MDI\frmReportViewer.Designer.vb">
+      <DependentUpon>frmReportViewer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MDI\frmReportViewer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MDI\frmMain.Designer.vb">
+      <DependentUpon>frmMain.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MDI\frmMain.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MDI\InfoCenter.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="StartUp.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Utility\frmMassDiscount.Designer.vb">
+      <DependentUpon>frmMassDiscount.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Utility\frmMassDiscount.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Utility\frmShowSlideShow.Designer.vb">
+      <DependentUpon>frmShowSlideShow.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Utility\frmShowSlideShow.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Utility\frmSlideShowItems.Designer.vb">
+      <DependentUpon>frmSlideShowItems.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Utility\frmSlideShowItems.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\frmVoucherType.Designer.vb">
+      <DependentUpon>frmVoucherType.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\frmVoucherType.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmYearEndProcess.Designer.vb">
+      <DependentUpon>frmYearEndProcess.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmYearEndProcess.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <EmbeddedResource Include="Admin\frmDistrict.resx">
+      <DependentUpon>frmDistrict.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\frmAccountSetup.resx">
+      <DependentUpon>frmAccountSetup.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Agent\frmAgentOutStanding.resx">
+      <DependentUpon>frmAgentOutStanding.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Agent\frmAgentReceipt.resx">
+      <DependentUpon>frmAgentReceipt.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="aReport\harihar\SalesBill_h.rdlc" />
+    <EmbeddedResource Include="bin\Reports\aEmbordaryBill.rdlc" />
+    <EmbeddedResource Include="bin\Reports\aGSTR3B1.rdlc" />
+    <EmbeddedResource Include="bin\Reports\aPurchaseBill.rdlc" />
+    <EmbeddedResource Include="bin\Reports\accountPartyPriceList.rdlc" />
+    <EmbeddedResource Include="bin\Reports\aReplace.rdlc" />
+    <EmbeddedResource Include="bin\Reports\BankPayment.rdlc" />
+    <EmbeddedResource Include="bin\Reports\BankReceipt.rdlc" />
+    <EmbeddedResource Include="bin\Reports\Blank.rdlc" />
+    <EmbeddedResource Include="bin\Reports\CashReceipt.rdlc" />
+    <EmbeddedResource Include="bin\Reports\CashReceiptEnglish.rdlc" />
+    <EmbeddedResource Include="bin\Reports\aChallan.rdlc" />
+    <EmbeddedResource Include="bin\Reports\AgentReceipt.rdlc" />
+    <EmbeddedResource Include="bin\Reports\B2CS.rdlc" />
+    <EmbeddedResource Include="bin\Reports\aIPurchaseReturn.rdlc" />
+    <EmbeddedResource Include="bin\Reports\aPurchaseReturn.rdlc" />
+    <EmbeddedResource Include="bin\Reports\REP_Statement.rdlc" />
+    <EmbeddedResource Include="bin\Reports\REP_Statement11.rdlc" />
+    <EmbeddedResource Include="bin\Reports\PurchaseTDSBill.rdlc" />
+    <EmbeddedResource Include="bin\Reports\REP_ITEMWISE_SALES.rdlc" />
+    <EmbeddedResource Include="bin\Reports\REP_SALESRETURN_GST.rdlc" />
+    <EmbeddedResource Include="bin\Reports\REP_HSNPurchase.rdlc" />
+    <EmbeddedResource Include="bin\Reports\REP_HSNSales.rdlc" />
+    <EmbeddedResource Include="bin\Reports\REPClear.rdlc" />
+    <EmbeddedResource Include="bin\Reports\REP_AgentACCOUNTSTATEMENT.rdlc" />
+    <EmbeddedResource Include="bin\Reports\IGSThalf.rdlc" />
+    <EmbeddedResource Include="bin\Reports\repTransportSales.rdlc" />
+    <EmbeddedResource Include="bin\Reports\REP_Agent_CUSTOMERWISE.rdlc" />
+    <EmbeddedResource Include="bin\Reports\DebitNOTE.rdlc" />
+    <EmbeddedResource Include="bin\Reports\DeliveryChalan.rdlc" />
+    <EmbeddedResource Include="bin\Reports\aGSTR3B.rdlc" />
+    <EmbeddedResource Include="bin\Reports\PrintBarCode48StickerNova.rdlc" />
+    <EmbeddedResource Include="bin\Reports\PrintBarCode65StickerNova.rdlc" />
+    <EmbeddedResource Include="bin\Reports\PrintLabel65StickerNova.rdlc" />
+    <EmbeddedResource Include="bin\Reports\REG_LR.rdlc" />
+    <EmbeddedResource Include="bin\Reports\REP_debit.rdlc" />
+    <EmbeddedResource Include="bin\Reports\REP_GST.rdlc" />
+    <EmbeddedResource Include="bin\Reports\REP_GST_MONTHLY_COMPUTATION.rdlc" />
+    <EmbeddedResource Include="bin\Reports\REP_OUTSTANDING_CUSTOMERWISE.rdlc" />
+    <EmbeddedResource Include="bin\Reports\REP_SALESBILLWISE_GST.rdlc" />
+    <EmbeddedResource Include="bin\Reports\rptHistory.rdlc" />
+    <EmbeddedResource Include="bin\Reports\REP_Entry_GST.rdlc" />
+    <EmbeddedResource Include="bin\Reports\REP_STOCK_ANALYSIS_ENGLISH.rdlc" />
+    <EmbeddedResource Include="bin\Reports\rTaxBill.rdlc" />
+    <EmbeddedResource Include="bin\Reports\SalesBill.rdlc" />
+    <EmbeddedResource Include="bin\Reports\SalesBillwihtoutGST.rdlc" />
+    <EmbeddedResource Include="bin\Reports\IGSTBill.rdlc" />
+    <EmbeddedResource Include="bin\Reports\PurchaseReturn.rdlc" />
+    <EmbeddedResource Include="bin\Reports\REP_PURCHASEWISE_VAT.rdlc" />
+    <EmbeddedResource Include="bin\Reports\REP_SALESBILLWISE_IGST.rdlc" />
+    <EmbeddedResource Include="bin\Reports\Esitmate.rdlc" />
+    <EmbeddedResource Include="bin\Reports\EndOfDay.rdlc" />
+    <EmbeddedResource Include="bin\Reports\REP_ACCOUNTSTATEMENT.rdlc" />
+    <EmbeddedResource Include="bin\Reports\REP_BUSINESS_GENERAL_STOCK_ANALYSIS.rdlc" />
+    <EmbeddedResource Include="bin\Reports\REP_SALESBILLWISE_VAT.rdlc" />
+    <EmbeddedResource Include="bin\Reports\REP_UTILITY_ENVELOPE_ENGLISH.rdlc" />
+    <EmbeddedResource Include="bin\Reports\rptSalaryAll.rdlc" />
+    <EmbeddedResource Include="bin\Reports\PurchaseBill.rdlc" />
+    <EmbeddedResource Include="bin\Reports\rptAccountPartyPriceList.rdlc" />
+    <EmbeddedResource Include="bin\Reports\rptBonus.rdlc" />
+    <EmbeddedResource Include="bin\Reports\LabourSalesBill.rdlc" />
+    <EmbeddedResource Include="bin\Reports\PrintLabel8Sticker.rdlc" />
+    <EmbeddedResource Include="bin\Reports\REG_PAYROLL_DAILY_ATTENDANCE.rdlc" />
+    <EmbeddedResource Include="bin\Reports\REP_UTILITY_CHEQUE_PRINT_ENGLISH.rdlc" />
+    <EmbeddedResource Include="bin\Reports\rptAdvancePayment.rdlc" />
+    <EmbeddedResource Include="bin\Reports\rptAttendance.rdlc" />
+    <EmbeddedResource Include="bin\Reports\rptHoliday.rdlc" />
+    <EmbeddedResource Include="bin\Reports\rptLeave.rdlc" />
+    <EmbeddedResource Include="bin\Reports\rptLoan.rdlc" />
+    <EmbeddedResource Include="bin\Reports\rptPartyPriceList.rdlc" />
+    <EmbeddedResource Include="bin\Reports\rptPriceList.rdlc" />
+    <EmbeddedResource Include="bin\Reports\rptSalary.rdlc" />
+    <EmbeddedResource Include="bin\Reports\SalesReturn.rdlc" />
+    <EmbeddedResource Include="bin\Reports\TaxBill.rdlc" />
+    <EmbeddedResource Include="bin\Reports\VOUCHER_GL_CREDITNOTE.rdlc" />
+    <EmbeddedResource Include="bin\Reports\VOU_ExpenceEntry.rdlc" />
+    <EmbeddedResource Include="bin\Reports\WholeSalesBillchange.rdlc" />
+    <EmbeddedResource Include="bin\Reports\Challan.rdlc" />
+    <EmbeddedResource Include="bin\Reports\WholeSalesChallan.rdlc" />
+    <EmbeddedResource Include="bin\Reports\WholeSalesChallanDuplicate.rdlc" />
+    <EmbeddedResource Include="Business Management\03 Inquiry\frmEndOfDay.resx">
+      <DependentUpon>frmEndOfDay.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\03 Inquiry\frmPurchaseInquiry.resx">
+      <DependentUpon>frmPurchaseInquiry.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\03 Inquiry\frmSalesInquiry.resx">
+      <DependentUpon>frmSalesInquiry.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\03 Inquiry\frmSalesUtility.resx">
+      <DependentUpon>frmSalesUtility.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\03 Inquiry\frmStockInquiry.resx">
+      <DependentUpon>frmStockInquiry.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\04 Register\frmPurchaseRegister.resx">
+      <DependentUpon>frmPurchaseRegister.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\04 Register\frmPurchaseReturnRegister.resx">
+      <DependentUpon>frmPurchaseReturnRegister.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\04 Register\frmRegDeliveryDate.resx">
+      <DependentUpon>frmRegDeliveryDate.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\04 Register\frmRegOpeningStock.resx">
+      <DependentUpon>frmRegOpeningStock.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\04 Register\frmSalesRegister.resx">
+      <DependentUpon>frmSalesRegister.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\04 Register\frmSalesReturnRegister.resx">
+      <DependentUpon>frmSalesReturnRegister.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmRepStatement.resx">
+      <DependentUpon>frmRepStatement.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmRepSummary.resx">
+      <DependentUpon>frmRepSummary.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmAgentLedger.resx">
+      <DependentUpon>frmAgentLedger.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmAgentWisePurchase.resx">
+      <DependentUpon>frmAgentWisePurchase.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmAsOnDateStockLedger.resx">
+      <DependentUpon>frmAsOnDateStockLedger.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmItemCategoryWisePurchase.resx">
+      <DependentUpon>frmItemCategoryWisePurchase.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmItemWisePurchase.resx">
+      <DependentUpon>frmItemWisePurchase.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmnewSalesAnalysis.resx">
+      <DependentUpon>frmnewSalesAnalysis.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmPriceReport.resx">
+      <DependentUpon>frmPriceReport.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmRepBillWiseProfit.resx">
+      <DependentUpon>frmRepBillWiseProfit.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmRepCustomerWiseItemMovement.resx">
+      <DependentUpon>frmRepCustomerWiseItemMovement.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmRepCustomerWiseOutStanding.resx">
+      <DependentUpon>frmRepCustomerWiseOutStanding.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmRepCustomerWiseSales.resx">
+      <DependentUpon>frmRepCustomerWiseSales.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmRepDepartmentWiseStock.resx">
+      <DependentUpon>frmRepDepartmentWiseStock.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmRepFastMovingItems.resx">
+      <DependentUpon>frmRepFastMovingItems.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmRepFORM201B.resx">
+      <DependentUpon>frmRepFORM201B.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmRepItemCategoryWiseSales.resx">
+      <DependentUpon>frmRepItemCategoryWiseSales.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmRepItemCategoryWiseStock.resx">
+      <DependentUpon>frmRepItemCategoryWiseStock.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmRepItemWiseSales.resx">
+      <DependentUpon>frmRepItemWiseSales.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmRepLowStockAnalysis.resx">
+      <DependentUpon>frmRepLowStockAnalysis.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmRepMISWithoutTaxPurchase.resx">
+      <DependentUpon>frmRepMISWithoutTaxPurchase.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmRepMonthWisePurchase.resx">
+      <DependentUpon>frmRepMonthWisePurchase.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmRepMonthWiseSales.resx">
+      <DependentUpon>frmRepMonthWiseSales.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmRepPurchaseWiseCST.resx">
+      <DependentUpon>frmRepPurchaseWiseCST.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmRepSalesAnalysis.resx">
+      <DependentUpon>frmRepSalesAnalysis.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmRepSalesmanTarget.resx">
+      <DependentUpon>frmRepSalesmanTarget.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmRepSalesmanWiseSales.resx">
+      <DependentUpon>frmRepSalesmanWiseSales.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmRepSlowMovingItem.resx">
+      <DependentUpon>frmRepSlowMovingItem.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmRepSupOutStanding.resx">
+      <DependentUpon>frmRepSupOutStanding.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmRepSupplierWiseItemCategoryWiseStock.resx">
+      <DependentUpon>frmRepSupplierWiseItemCategoryWiseStock.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmRepSupplierWiseProfit.resx">
+      <DependentUpon>frmRepSupplierWiseProfit.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmRepSupplierWiseSales.resx">
+      <DependentUpon>frmRepSupplierWiseSales.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmrptTransport.resx">
+      <DependentUpon>frmrptTransport.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmStockAnalysis.resx">
+      <DependentUpon>frmStockAnalysis.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Business Management\05 Reports\frmSupplierGroupWisePurchase.resx">
+      <DependentUpon>frmSupplierGroupWisePurchase.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CRM\frmfollowup.resx">
+      <DependentUpon>frmfollowup.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CRM\frmInquiry.resx">
+      <DependentUpon>frmInquiry.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmRepLR.resx">
+      <DependentUpon>frmRepLR.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GST\frmUnregGST.resx">
+      <DependentUpon>frmUnregGST.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GST\frmGSTCredit.resx">
+      <DependentUpon>frmGSTCredit.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GST\frmHSN.resx">
+      <DependentUpon>frmHSN.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GST\frmCrNote.resx">
+      <DependentUpon>frmCrNote.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GST\frmDbNote.resx">
+      <DependentUpon>frmDbNote.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GST\frmGSTEntry.resx">
+      <DependentUpon>frmGSTEntry.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GST\frmGSTR3B.resx">
+      <DependentUpon>frmGSTR3B.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GST\frmGSTSales.resx">
+      <DependentUpon>frmGSTSales.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GST\frmRepComputation.resx">
+      <DependentUpon>frmRepComputation.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GST\frmClearBill.resx">
+      <DependentUpon>frmClearBill.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmAgent.resx">
+      <DependentUpon>frmAgent.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmMesurementType.resx">
+      <DependentUpon>frmMesurementType.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmOpeningItemStock.resx">
+      <DependentUpon>frmOpeningItemStock.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmPriceItem.resx">
+      <DependentUpon>frmPriceItem.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmDesignNo.resx">
+      <DependentUpon>frmDesignNo.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmItemCreateUtility.resx">
+      <DependentUpon>frmItemCreateUtility.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmStockPoint.resx">
+      <DependentUpon>frmStockPoint.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MDI\About.resx">
+      <DependentUpon>About.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmlotSales.resx">
+      <DependentUpon>frmlotSales.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmDailyChalan.resx">
+      <DependentUpon>frmDailyChalan.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmFeraSales.resx">
+      <DependentUpon>frmFeraSales.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmShop.resx">
+      <DependentUpon>frmShop.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmtaxPurchaseReturn.resx">
+      <DependentUpon>frmtaxPurchaseReturn.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmNewPurchaseG.resx">
+      <DependentUpon>frmNewPurchaseG.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmRedimaid.resx">
+      <DependentUpon>frmRedimaid.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmSalesExport.resx">
+      <DependentUpon>frmSalesExport.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmsalesLocal.resx">
+      <DependentUpon>frmsalesLocal.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmIceCream.resx">
+      <DependentUpon>frmIceCream.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmAgentbill.resx">
+      <DependentUpon>frmAgentbill.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmPurchaseBarcode.resx">
+      <DependentUpon>frmPurchaseBarcode.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmReco.resx">
+      <DependentUpon>frmReco.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmReturnSales.resx">
+      <DependentUpon>frmReturnSales.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmSalesBarcode.resx">
+      <DependentUpon>frmSalesBarcode.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmSmallbill.resx">
+      <DependentUpon>frmSmallbill.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frm2Embrodary.resx">
+      <DependentUpon>frm2Embrodary.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmchalan.resx">
+      <DependentUpon>frmchalan.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmGatepassentry.resx">
+      <DependentUpon>frmGatepassentry.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmItemMerge.resx">
+      <DependentUpon>frmItemMerge.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmNewPurchase.resx">
+      <DependentUpon>frmNewPurchase.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmOpeningStock.resx">
+      <DependentUpon>frmOpeningStock.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmbatch.resx">
+      <DependentUpon>frmbatch.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frm1Tax.resx">
+      <DependentUpon>frm1Tax.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmPurchase1.resx">
+      <DependentUpon>frmPurchase1.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmTax.resx">
+      <DependentUpon>frmTax.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\preview.resx">
+      <DependentUpon>preview.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dashboard\frmItemDeliveryInquiry.resx">
+      <DependentUpon>frmItemDeliveryInquiry.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dashboard\frmRepCustomerBillPrint.resx">
+      <DependentUpon>frmRepCustomerBillPrint.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dashboard\frmStockItemwise.resx">
+      <DependentUpon>frmStockItemwise.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CRM\frmCoupons.resx">
+      <DependentUpon>frmCoupons.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CRM\frmFields.resx">
+      <DependentUpon>frmFields.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CRM\frmUDFTemplate.resx">
+      <DependentUpon>frmUDFTemplate.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CRM\frmCouponIssue.resx">
+      <DependentUpon>frmCouponIssue.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CRM\frmPopup.resx">
+      <DependentUpon>frmPopup.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CRM\frmReplacements.resx">
+      <DependentUpon>frmReplacements.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmAccountGroup.resx">
+      <DependentUpon>frmAccountGroup.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmCashReceiptPaymentEntry.resx">
+      <DependentUpon>frmCashReceiptPaymentEntry.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmCreditNote.resx">
+      <DependentUpon>frmCreditNote.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmDebitNote.resx">
+      <DependentUpon>frmDebitNote.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmDocumentAllocation.resx">
+      <DependentUpon>frmDocumentAllocation.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmIncomeEntry.resx">
+      <DependentUpon>frmIncomeEntry.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmJournalVoucher.resx">
+      <DependentUpon>frmJournalVoucher.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dashboard\frmGroupWiseOutStanding.resx">
+      <DependentUpon>frmGroupWiseOutStanding.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmMonthlyView.resx">
+      <DependentUpon>frmMonthlyView.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmRegBankReceipt.resx">
+      <DependentUpon>frmRegBankReceipt.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmCashAndBankBook.resx">
+      <DependentUpon>frmCashAndBankBook.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmFinalReportBalanceSheet.resx">
+      <DependentUpon>frmFinalReportBalanceSheet.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmFinalReportProfitAndLoss.resx">
+      <DependentUpon>frmFinalReportProfitAndLoss.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmFinalReportTrialBalance.resx">
+      <DependentUpon>frmFinalReportTrialBalance.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmRepBankBook.resx">
+      <DependentUpon>frmRepBankBook.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmRepCashBook.resx">
+      <DependentUpon>frmRepCashBook.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmRepCustomerBillSummary.resx">
+      <DependentUpon>frmRepCustomerBillSummary.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmRepDateWiseCashFlow.resx">
+      <DependentUpon>frmRepDateWiseCashFlow.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Maintenance\frmLedgerRebuild.resx">
+      <DependentUpon>frmLedgerRebuild.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MDI\frmBrowser.resx">
+      <DependentUpon>frmBrowser.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MDI\SplashScreen1.resx">
+      <DependentUpon>SplashScreen1.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payroll\frmHoliday.resx">
+      <DependentUpon>frmHoliday.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payroll\frmShift.resx">
+      <DependentUpon>frmShift.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payroll\frmEmployee.resx">
+      <DependentUpon>frmEmployee.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payroll\frmPayrollDepartment.resx">
+      <DependentUpon>frmPayrollDepartment.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payroll\frmPayrollDesignation.resx">
+      <DependentUpon>frmPayrollDesignation.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payroll\frmAttendance1.resx">
+      <DependentUpon>frmAttendance1.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payroll\frmUpadEntry.resx">
+      <DependentUpon>frmUpadEntry.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payroll\frmHourlySalaryPosting.resx">
+      <DependentUpon>frmHourlySalaryPosting.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payroll\frmLeave.resx">
+      <DependentUpon>frmLeave.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payroll\frmLoan.resx">
+      <DependentUpon>frmLoan.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payroll\frmRepDateWiseAttendance.resx">
+      <DependentUpon>frmRepDateWiseAttendance.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payroll\frmEmployeeSummary.resx">
+      <DependentUpon>frmEmployeeSummary.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Production\frmLotNo.resx">
+      <DependentUpon>frmLotNo.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Production\frmJobIssue.resx">
+      <DependentUpon>frmJobIssue.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Production\frmJobOrder.resx">
+      <DependentUpon>frmJobOrder.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Production\frmJobReceived.resx">
+      <DependentUpon>frmJobReceived.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Production\frmProcessWisePendingInquiry.resx">
+      <DependentUpon>frmProcessWisePendingInquiry.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Production\frmWorkerWisePendingInquiry.resx">
+      <DependentUpon>frmWorkerWisePendingInquiry.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Production\frmRegJobIssue.resx">
+      <DependentUpon>frmRegJobIssue.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Production\frmRegJobReceived.resx">
+      <DependentUpon>frmRegJobReceived.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SMS\frmBirthdaySMS.resx">
+      <DependentUpon>frmBirthdaySMS.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SMS\frmUpdateDNDList.resx">
+      <DependentUpon>frmUpdateDNDList.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utility\frmAddressBook.resx">
+      <DependentUpon>frmAddressBook.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utility\frmBackupRestore.resx">
+      <DependentUpon>frmBackupRestore.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmBalanceSheetGroups.resx">
+      <DependentUpon>frmBalanceSheetGroups.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmBank.resx">
+      <DependentUpon>frmBank.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmBankPayment.resx">
+      <DependentUpon>frmBankPayment.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmBankReceipt.resx">
+      <DependentUpon>frmBankReceipt.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmNarration.resx">
+      <DependentUpon>frmNarration.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmCashReceipt.resx">
+      <DependentUpon>frmCashReceipt.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmCash.resx">
+      <DependentUpon>frmCash.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmCashPayment.resx">
+      <DependentUpon>frmCashPayment.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\frmCity.resx">
+      <DependentUpon>frmCity.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmColor.resx">
+      <DependentUpon>frmColor.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\frmCompany.resx">
+      <DependentUpon>frmCompany.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\SearchControl.resx">
+      <DependentUpon>SearchControl.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\frmCostEncryptMethod.resx">
+      <DependentUpon>frmCostEncryptMethod.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\frmCountry.resx">
+      <DependentUpon>frmCountry.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmCustomerGroup.resx">
+      <DependentUpon>frmCustomerGroup.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmCustomer.resx">
+      <DependentUpon>frmCustomer.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dashboard\frmDashboard.resx">
+      <DependentUpon>frmDashboard.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmDepartment.resx">
+      <DependentUpon>frmDepartment.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmEstimate.resx">
+      <DependentUpon>frmEstimate.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\FrmChangePassword.resx">
+      <DependentUpon>FrmChangePassword.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MDI\frmParent.resx">
+      <DependentUpon>frmParent.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MDI\frmLogin.resx">
+      <DependentUpon>frmLogin.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmGeneralExpence.resx">
+      <DependentUpon>frmGeneralExpence.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmGeneralAccount.resx">
+      <DependentUpon>frmGeneralAccount.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dashboard\frmAccountInquiry.resx">
+      <DependentUpon>frmAccountInquiry.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmItemCategory.resx">
+      <DependentUpon>frmItemCategory.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmItemNotes.resx">
+      <DependentUpon>frmItemNotes.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmItem.resx">
+      <DependentUpon>frmItem.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmOpeningBalance.resx">
+      <DependentUpon>frmOpeningBalance.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Production\frmProcess.resx">
+      <DependentUpon>frmProcess.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Production\frmProcessTemplate.resx">
+      <DependentUpon>frmProcessTemplate.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Production\frmWorker.resx">
+      <DependentUpon>frmWorker.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmWholeSales.resx">
+      <DependentUpon>frmWholeSales.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SMS\frmCustomizedSMS.resx">
+      <DependentUpon>frmCustomizedSMS.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SMS\frmOutStandingSMS.resx">
+      <DependentUpon>frmOutStandingSMS.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SMS\frmSMSSettings.resx">
+      <DependentUpon>frmSMSSettings.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmStock.resx">
+      <DependentUpon>frmStock.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\frmParameterSetup.resx">
+      <DependentUpon>frmParameterSetup.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmPattern.resx">
+      <DependentUpon>frmPattern.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utility\frmBarCodePrint.resx">
+      <DependentUpon>frmBarCodePrint.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utility\frmBarcodeStockInquiry.resx">
+      <DependentUpon>frmBarcodeStockInquiry.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utility\frmChequePrint.resx">
+      <DependentUpon>frmChequePrint.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utility\frmImportMasters.resx">
+      <DependentUpon>frmImportMasters.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utility\frmManualLabelPrint.resx">
+      <DependentUpon>frmManualLabelPrint.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utility\frmPrintAddressLabel.resx">
+      <DependentUpon>frmPrintAddressLabel.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utility\frmPrintEnvelope.resx">
+      <DependentUpon>frmPrintEnvelope.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmPurchaseReturn.resx">
+      <DependentUpon>frmPurchaseReturn.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmReceiptBookIssue.resx">
+      <DependentUpon>frmReceiptBookIssue.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmCashReceiptRegister.resx">
+      <DependentUpon>frmCashReceiptRegister.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmRepBankPaymentRegister.resx">
+      <DependentUpon>frmRepBankPaymentRegister.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmRepCashPaymentRegister.resx">
+      <DependentUpon>frmRepCashPaymentRegister.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GST\frmRepPurchaseWiseVAT.resx">
+      <DependentUpon>frmRepPurchaseWiseVAT.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GST\frmRepSalesWiseVAT.resx">
+      <DependentUpon>frmRepSalesWiseVAT.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmPartyLedgerSummary.resx">
+      <DependentUpon>frmPartyLedgerSummary.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dashboard\frmRepDailyActivityStatement.resx">
+      <DependentUpon>frmRepDailyActivityStatement.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmRepOpeningBalanceRegister.resx">
+      <DependentUpon>frmRepOpeningBalanceRegister.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="General Ledger\frmReportAccountStatement.resx">
+      <DependentUpon>frmReportAccountStatement.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmSalesMan.resx">
+      <DependentUpon>frmSalesMan.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transactions\frmSalesReturn.resx">
+      <DependentUpon>frmSalesReturn.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmSize.resx">
+      <DependentUpon>frmSize.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\frmState.resx">
+      <DependentUpon>frmState.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utility\frmRemider.resx">
+      <DependentUpon>frmRemider.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utility\frmShowReminder.resx">
+      <DependentUpon>frmShowReminder.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utility\frmVoucherReOrdering.resx">
+      <DependentUpon>frmVoucherReOrdering.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utility\Import.resx">
+      <DependentUpon>Import.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utility\frmMultiImageSlideShow.resx">
+      <DependentUpon>frmMultiImageSlideShow.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utility\frmStockImageUpdates.resx">
+      <DependentUpon>frmStockImageUpdates.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utility\frmStockUpdate.resx">
+      <DependentUpon>frmStockUpdate.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmStyle.resx">
+      <DependentUpon>frmStyle.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmSupplier.resx">
+      <DependentUpon>frmSupplier.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\frmTaxSetup.resx">
+      <DependentUpon>frmTaxSetup.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmTransport.resx">
+      <DependentUpon>frmTransport.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\frmUOM.resx">
+      <DependentUpon>frmUOM.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\frmResetLogin.resx">
+      <DependentUpon>frmResetLogin.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\frmUser.resx">
+      <DependentUpon>frmUser.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MDI\frmReportViewer.resx">
+      <DependentUpon>frmReportViewer.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MDI\frmMain.resx">
+      <DependentUpon>frmMain.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <Generator>PublicVbMyResourcesResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utility\frmMassDiscount.resx">
+      <DependentUpon>frmMassDiscount.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utility\frmShowSlideShow.resx">
+      <DependentUpon>frmShowSlideShow.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utility\frmSlideShowItems.resx">
+      <DependentUpon>frmSlideShowItems.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\frmVoucherType.resx">
+      <DependentUpon>frmVoucherType.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmYearEndProcess.resx">
+      <DependentUpon>frmYearEndProcess.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.2.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 2.0 %28x86%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="Images\8.jpg" />
+    <Content Include="Images\AboutUs.jpg" />
+    <Content Include="Images\BarCode2-4.jpg" />
+    <Content Include="Images\BarCode2-6.jpg" />
+    <Content Include="Images\Barcode3-6.jpg" />
+    <Content Include="Images\Barcode3-8.jpg" />
+    <Content Include="Images\Barcode4-10.jpg" />
+    <Content Include="Images\BarCode5-13.jpg" />
+    <Content Include="Images\Barcode5-6.jpg" />
+    <Content Include="Images\Barcode5-8.jpg" />
+    <Content Include="Images\Barcode6.jpg" />
+    <Content Include="Images\Barcode8.jpg" />
+    <Content Include="Images\Favicon.ico" />
+    <Content Include="Images\Icons\Add.png" />
+    <Content Include="Images\Icons\Address.png" />
+    <None Include="Images\Icons\Back.png" />
+    <Content Include="Images\Icons\Bank-account.png" />
+    <None Include="Images\Icons\Bank-Payment.png" />
+    <None Include="Images\Icons\BarCode.png" />
+    <Content Include="Images\Icons\BarCodePrint.jpg" />
+    <Content Include="Images\Icons\Calculator.png" />
+    <None Include="Images\Icons\Camera.png" />
+    <Content Include="Images\Icons\cancel.png" />
+    <Content Include="Images\Icons\Cash Get.bmp" />
+    <Content Include="Images\Icons\cash-account.png" />
+    <Content Include="Images\Icons\Cash-Payment.png" />
+    <Content Include="Images\Icons\Cash-Received.png" />
+    <Content Include="Images\Icons\cash.png" />
+    <Content Include="Images\Icons\Chemical Industries.png" />
+    <Content Include="Images\Icons\cheque.png" />
+    <Content Include="Images\Icons\Contact.png" />
+    <Content Include="Images\Icons\Correct.png" />
+    <Content Include="Images\Icons\CreditCard.png" />
+    <Content Include="Images\Icons\customer-icon.png" />
+    <Content Include="Images\Icons\Customer.png" />
+    <Content Include="Images\Icons\DataRefresh.gif" />
+    <Content Include="Images\Icons\delete.png" />
+    <Content Include="Images\Icons\Delete2.png" />
+    <Content Include="Images\Icons\Delete3.png" />
+    <Content Include="Images\Icons\Done.png" />
+    <None Include="Images\Icons\Download.png" />
+    <Content Include="Images\Icons\edit.png" />
+    <Content Include="Images\Icons\Email.png" />
+    <Content Include="Images\Icons\exit.png" />
+    <Content Include="Images\Icons\export-icon.png" />
+    <Content Include="Images\Icons\import-icon.png" />
+    <Content Include="Images\Icons\LoadingBar.gif" />
+    <Content Include="Images\Icons\Mobile.png" />
+    <None Include="Images\Icons\Next.png" />
+    <None Include="Images\Icons\Mobile2.png" />
+    <Content Include="Images\Icons\open.png" />
+    <None Include="Images\Icons\Period.png" />
+    <Content Include="Images\Icons\Phone.png" />
+    <Content Include="Images\Icons\print.png" />
+    <Content Include="Images\Icons\Print2.png" />
+    <Content Include="Images\Icons\purchase.png" />
+    <Content Include="Images\Icons\Purchase1.png" />
+    <Content Include="Images\Icons\refresh.png" />
+    <Content Include="Images\Icons\register.png" />
+    <Content Include="Images\Icons\Remark.png" />
+    <Content Include="Images\Icons\remove.png" />
+    <Content Include="Images\Icons\report.png" />
+    <None Include="Images\Icons\sales.png" />
+    <Content Include="Images\Icons\Rupees.jpg" />
+    <None Include="Images\Icons\Sales001.png" />
+    <Content Include="Images\Icons\salesman.png" />
+    <Content Include="Images\Icons\Save.png" />
+    <Content Include="Images\Icons\search.png" />
+    <None Include="Images\Icons\ServicePack.jpg" />
+    <Content Include="Images\Icons\Settlement.png" />
+    <Content Include="Images\Icons\Supplier.png" />
+    <Content Include="Images\Icons\Upload.png" />
+    <Content Include="Images\Icons\User-Group-icon.png" />
+    <Content Include="Images\Icons\user.png" />
+    <Content Include="Images\Icons\Wait Wheel 16X16.gif" />
+    <None Include="Images\Icons\WebSysLogo.png" />
+    <Content Include="Images\Icons\WholesaleBar.gif" />
+    <Content Include="Images\LoginUser.png" />
+    <Content Include="MyIcon.ico" />
+    <None Include="My Project\app.manifest" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="ReportDataSet.xsc">
+      <DependentUpon>ReportDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="ReportDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>ReportDataSet.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="ReportDataSet.xss">
+      <DependentUpon>ReportDataSet.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Business\Business.vbproj">
+      <Project>{EE392787-4725-4354-AFB8-5BAC84E791C5}</Project>
+      <Name>Business</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Data\Data.vbproj">
+      <Project>{7F03C644-BA3C-4FD2-8240-BC9320890039}</Project>
+      <Name>Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Entities\Entities.vbproj">
+      <Project>{A2D9E3C8-899E-4B93-9D54-C0C73EECCF85}</Project>
+      <Name>Entities</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="AMC\" />
+    <Folder Include="aReport\ajanta\" />
+    <Folder Include="aReport\akash\" />
+    <Folder Include="aReport\Ansh\" />
+    <Folder Include="aReport\Arpan\" />
+    <Folder Include="aReport\AUM\" />
+    <Folder Include="aReport\baby\" />
+    <Folder Include="aReport\bhavani\" />
+    <Folder Include="aReport\bhuj\" />
+    <Folder Include="aReport\Books\" />
+    <Folder Include="aReport\gajanand\" />
+    <Folder Include="aReport\himanshu\" />
+    <Folder Include="aReport\JAGDISH\" />
+    <Folder Include="aReport\Jheel\" />
+    <Folder Include="aReport\kdiya\" />
+    <Folder Include="aReport\kelvin\" />
+    <Folder Include="aReport\Khetshwar\" />
+    <Folder Include="aReport\khodal\" />
+    <Folder Include="aReport\lotus\" />
+    <Folder Include="aReport\Mahalaxmi\" />
+    <Folder Include="aReport\Mahavir\" />
+    <Folder Include="aReport\mawavala\" />
+    <Folder Include="aReport\Mayur\" />
+    <Folder Include="aReport\NX\" />
+    <Folder Include="aReport\other\" />
+    <Folder Include="aReport\r.b.creation\" />
+    <Folder Include="aReport\RadheRadhe\" />
+    <Folder Include="aReport\ramdev\" />
+    <Folder Include="aReport\rameshbhai\" />
+    <Folder Include="aReport\resham\" />
+    <Folder Include="aReport\rinkal\" />
+    <Folder Include="aReport\Riya\" />
+    <Folder Include="aReport\rudra\" />
+    <Folder Include="aReport\sarita_food\" />
+    <Folder Include="aReport\Shivsakti\" />
+    <Folder Include="aReport\silverstone\" />
+    <Folder Include="aReport\silver\" />
+    <Folder Include="aReport\SUBHAM\" />
+    <Folder Include="aReport\vardhman\" />
+    <Folder Include="aReport\Viratra\" />
+    <Folder Include="aReport\vishal\" />
+    <Folder Include="Business Management\06 M.I.S\" />
+    <Folder Include="Photo\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.VisualBasic.targets" />
+  <PropertyGroup>
+    <PreBuildEvent>
+    </PreBuildEvent>
+    <PostBuildEvent>
+    </PostBuildEvent>
+  </PropertyGroup>
+</Project>

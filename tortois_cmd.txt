@@ -1,0 +1,9 @@
+git status
+git remote -v
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/chandreshpatel2608/RudraSoftech_ERP.git
+git push -u origin HEAD
+
+
+git remote  set-url origin https://github.com/chandreshpatel2608/RudraSoftech_ERP.git

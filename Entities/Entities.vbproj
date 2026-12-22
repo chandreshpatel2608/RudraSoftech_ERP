@@ -1,0 +1,243 @@
+﻿<Project DefaultTargets="Build" ToolsVersion="3.5" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectType>Local</ProjectType>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{A2D9E3C8-899E-4B93-9D54-C0C73EECCF85}</ProjectGuid>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ApplicationIcon>
+    </ApplicationIcon>
+    <AssemblyKeyContainerName>
+    </AssemblyKeyContainerName>
+    <AssemblyName>Entities</AssemblyName>
+    <AssemblyOriginatorKeyFile>
+    </AssemblyOriginatorKeyFile>
+    <AssemblyOriginatorKeyMode>None</AssemblyOriginatorKeyMode>
+    <DefaultClientScript>JScript</DefaultClientScript>
+    <DefaultHTMLPageLayout>Grid</DefaultHTMLPageLayout>
+    <DefaultTargetSchema>IE50</DefaultTargetSchema>
+    <DelaySign>false</DelaySign>
+    <OutputType>Library</OutputType>
+    <OptionCompare>Binary</OptionCompare>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>Off</OptionStrict>
+    <RootNamespace>Entities</RootNamespace>
+    <StartupObject>
+    </StartupObject>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <MyType>Windows</MyType>
+    <OldToolsVersion>0.0</OldToolsVersion>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <TargetFrameworkSubset>
+    </TargetFrameworkSubset>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>Entities.xml</DocumentationFile>
+    <BaseAddress>285212672</BaseAddress>
+    <ConfigurationOverrideFile>
+    </ConfigurationOverrideFile>
+    <DefineConstants>
+    </DefineConstants>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DebugSymbols>true</DebugSymbols>
+    <Optimize>false</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>42016,42017,42018,42019,42032</NoWarn>
+    <DebugType>full</DebugType>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>Entities.xml</DocumentationFile>
+    <BaseAddress>285212672</BaseAddress>
+    <ConfigurationOverrideFile>
+    </ConfigurationOverrideFile>
+    <DefineConstants>
+    </DefineConstants>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DebugSymbols>false</DebugSymbols>
+    <Optimize>true</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>42016,42017,42018,42019,42032</NoWarn>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System">
+      <Name>System</Name>
+    </Reference>
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data">
+      <Name>System.Data</Name>
+    </Reference>
+    <Reference Include="System.Xml">
+      <Name>System.XML</Name>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Data" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Account.vb" />
+    <Compile Include="AccountGroup.vb" />
+    <Compile Include="AddressBook.vb" />
+    <Compile Include="Agent.vb" />
+    <Compile Include="AssemblyInfo.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="AttendanceDetail.vb" />
+    <Compile Include="BankMaster.vb" />
+    <Compile Include="BankPayment.vb" />
+    <Compile Include="BankReceipt.vb" />
+    <Compile Include="BaseEntitiesComponent.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Brand.vb" />
+    <Compile Include="CashMaster.vb" />
+    <Compile Include="CashPayment.vb" />
+    <Compile Include="CashReceipt.vb" />
+    <Compile Include="ChequeDetail.vb" />
+    <Compile Include="ChequeHeader.vb" />
+    <Compile Include="Color.vb" />
+    <Compile Include="AdvancePayment.vb" />
+    <Compile Include="Followup.vb" />
+    <Compile Include="Holiday.vb" />
+    <Compile Include="Inquiry.vb" />
+    <Compile Include="Shift.vb" />
+    <Compile Include="Salary.vb" />
+    <Compile Include="CostEncryptMethod.vb" />
+    <Compile Include="CouponDetail.vb" />
+    <Compile Include="CouponHeader.vb" />
+    <Compile Include="CouponIssueDetail.vb" />
+    <Compile Include="CouponIssueHeader.vb" />
+    <Compile Include="CreditNote.vb" />
+    <Compile Include="DashBoard.vb" />
+    <Compile Include="DebitNote.vb" />
+    <Compile Include="DesignNo.vb" />
+    <Compile Include="District.vb" />
+    <Compile Include="DocumentBook.vb" />
+    <Compile Include="Employee.vb" />
+    <Compile Include="EstimateDetail.vb" />
+    <Compile Include="EstimateHeader.vb" />
+    <Compile Include="Fields.vb" />
+    <Compile Include="GeneralExpence.vb" />
+    <Compile Include="IncomeEntry.vb" />
+    <Compile Include="ItemCategorySizeDetail.vb" />
+    <Compile Include="ItemCategoryTaxDetail.vb" />
+    <Compile Include="ItemNotes.vb" />
+    <Compile Include="JobInHeader.vb" />
+    <Compile Include="JobInNewItemDetail.vb" />
+    <Compile Include="JobInReturnItemDetail.vb" />
+    <Compile Include="JobOutHeader.vb" />
+    <Compile Include="JobOutItemIssueDetail.vb" />
+    <Compile Include="JobOutItemRecievedDetail.vb" />
+    <Compile Include="JVDetail.vb" />
+    <Compile Include="JVHeader.vb" />
+    <Compile Include="Leave.vb" />
+    <Compile Include="Loan.vb" />
+    <Compile Include="LotNo.vb" />
+    <Compile Include="ManualLabelPrint.vb" />
+    <Compile Include="Menu.vb" />
+    <Compile Include="Mesurement.vb" />
+    <Compile Include="OpeningBalance.vb" />
+    <Compile Include="OpeningBalanceDetail.vb" />
+    <Compile Include="ParameterSetup.vb" />
+    <Compile Include="Pattern.vb" />
+    <Compile Include="PayrollDepartment.vb" />
+    <Compile Include="PayrollDesignation.vb" />
+    <Compile Include="PayrollHeader.vb" />
+    <Compile Include="PrintAddressLabel.vb" />
+    <Compile Include="Process.vb" />
+    <Compile Include="ProcessTemplateDetail.vb" />
+    <Compile Include="ProcessTemplateHeader.vb" />
+    <Compile Include="PurchaseDetail.vb" />
+    <Compile Include="PurchaseHeader.vb" />
+    <Compile Include="PurchaseOrderWithSales.vb" />
+    <Compile Include="PurchaseReturnDetail.vb" />
+    <Compile Include="PurchaseReturnHeader.vb" />
+    <Compile Include="ReceiptIssue.vb" />
+    <Compile Include="Reminder.vb" />
+    <Compile Include="Salesman.vb" />
+    <Compile Include="JobOrderDetail.vb" />
+    <Compile Include="JobOrderHeader.vb" />
+    <Compile Include="SalesReturnDetail.vb" />
+    <Compile Include="SalesReturnHeader.vb" />
+    <Compile Include="SettlementAllocationDetail.vb" />
+    <Compile Include="SetupInfo.vb" />
+    <Compile Include="SlideShowItems.vb" />
+    <Compile Include="SMSSettings.vb" />
+    <Compile Include="StockPoint.vb" />
+    <Compile Include="SupportLog.vb" />
+    <Compile Include="TagItemSale.vb" />
+    <Compile Include="CustomerGroup.vb" />
+    <Compile Include="Department.vb" />
+    <Compile Include="GeneralAccount.vb" />
+    <Compile Include="GroupLevel1.vb" />
+    <Compile Include="GroupLevel2.vb" />
+    <Compile Include="GroupLevel3.vb" />
+    <Compile Include="ItemCategory.vb" />
+    <Compile Include="City.vb" />
+    <Compile Include="Company.vb" />
+    <Compile Include="Country.vb" />
+    <Compile Include="Customer.vb" />
+    <Compile Include="PrintBarCode.vb" />
+    <Compile Include="SalesDetail.vb" />
+    <Compile Include="SalesHeader.vb" />
+    <Compile Include="Size.vb" />
+    <Compile Include="Style.vb" />
+    <Compile Include="Supplier.vb" />
+    <Compile Include="TagItem.vb" />
+    <Compile Include="TaxDetail.vb" />
+    <Compile Include="Transport.vb" />
+    <Compile Include="UDFEntry.vb" />
+    <Compile Include="UDFTemplate.vb" />
+    <Compile Include="UDFTemplateDetail.vb" />
+    <Compile Include="UOM.vb" />
+    <Compile Include="User.vb" />
+    <Compile Include="Item.vb" />
+    <Compile Include="State.vb" />
+    <Compile Include="UserMenu.vb" />
+    <Compile Include="VoucherType.vb" />
+    <Compile Include="Worker.vb" />
+    <Compile Include="Year.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="My Project\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.VisualBasic.targets" />
+  <PropertyGroup>
+    <PreBuildEvent>
+    </PreBuildEvent>
+    <PostBuildEvent>
+    </PostBuildEvent>
+  </PropertyGroup>
+</Project>
